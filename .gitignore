@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node / Next.js
+ui/node_modules/
+ui/.next/
+ui/out/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Credentials
+*.key
+*.pem
+service-account*.json
